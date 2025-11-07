@@ -1,0 +1,170 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Project Nova Design System - Pastel Pink Theme */
+
+@layer base {
+  :root {
+    /* Light Mode - Pastel Pink & Green Theme */
+    --background: 0 100% 91%; /* #FFD5D5 - soft pastel pink */
+    --foreground: 128 31% 35%; /* #3A6F43 - deep green for primary text */
+
+    --card: 0 100% 97%; /* #FFF0F0 - light pastel pink for surfaces */
+    --card-foreground: 128 31% 35%; /* deep green */
+
+    --popover: 0 100% 97%;
+    --popover-foreground: 128 31% 35%;
+
+    --primary: 0 92% 83%; /* #FDAAAA - accent pink for buttons */
+    --primary-foreground: 0 0% 100%; /* white text on pink buttons */
+
+    --secondary: 135 35% 52%; /* #59AC77 - fresh green for secondary elements */
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 0 100% 94%; /* lighter pastel pink */
+    --muted-foreground: 0 0% 29%; /* #4A4A4A - neutral gray for body text */
+
+    --accent-mint: 135 35% 52%; /* #59AC77 - fresh green */
+    --accent-lilac: 0 92% 83%; /* #FDAAAA - accent pink */
+    --accent-peach: 0 100% 91%; /* pastel pink base */
+
+    --accent: 135 35% 52%; /* fresh green */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 50% 88%; /* subtle pink border */
+    --input: 0 50% 88%;
+    --ring: 135 35% 52%; /* green focus ring */
+
+    /* Light Mode Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(0 100% 91%), hsl(0 100% 94%));
+    --gradient-card: linear-gradient(135deg, hsl(0 100% 97%), hsl(0 100% 99%));
+    --gradient-mint: linear-gradient(135deg, hsl(135 35% 52%), hsl(135 35% 58%));
+    --gradient-lilac: linear-gradient(135deg, hsl(0 92% 83%), hsl(0 92% 88%));
+    --gradient-peach: linear-gradient(135deg, hsl(0 100% 91%), hsl(0 100% 94%));
+
+    /* Light Mode Shadows */
+    --shadow-soft: 0 4px 20px hsl(0 50% 70% / 0.3);
+    --shadow-card: 0 8px 32px hsl(0 50% 65% / 0.25);
+    --shadow-float: 0 16px 48px hsl(0 50% 60% / 0.2);
+
+    --radius: 1rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark Mode - Navy & Dark Shades Theme */
+    --background: 209 52% 11%; /* #0D1B2A - deep navy blue */
+    --foreground: 60 14% 87%; /* #E0E1DD - off-white for readability */
+
+    --card: 213 35% 17%; /* #1B263B - slightly lighter navy */
+    --card-foreground: 60 14% 87%;
+
+    --popover: 213 35% 17%;
+    --popover-foreground: 60 14% 87%;
+
+    --primary: 208 30% 36%; /* #415A77 - muted steel blue for highlights */
+    --primary-foreground: 60 14% 87%;
+
+    --secondary: 209 29% 56%; /* #778DA9 - soft gray-blue for secondary accents */
+    --secondary-foreground: 60 14% 87%;
+
+    --muted: 213 35% 14%; /* darker navy */
+    --muted-foreground: 210 15% 74%; /* #B8C1C9 - muted gray-blue for secondary text */
+
+    --accent-mint: 208 30% 36%; /* muted steel blue */
+    --accent-lilac: 209 29% 56%; /* soft gray-blue */
+    --accent-peach: 0 0% 0%; /* #000000 - black for contrast areas */
+
+    --accent: 208 30% 36%;
+    --accent-foreground: 60 14% 87%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 213 35% 20%; /* slightly lighter navy border */
+    --input: 213 35% 20%;
+    --ring: 208 30% 36%; /* steel blue focus ring */
+
+    /* Dark Mode Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(209 52% 11%), hsl(213 35% 17%));
+    --gradient-card: linear-gradient(135deg, hsl(213 35% 17%), hsl(213 35% 20%));
+    --gradient-mint: linear-gradient(135deg, hsl(208 30% 36%), hsl(208 30% 42%));
+    --gradient-lilac: linear-gradient(135deg, hsl(209 29% 56%), hsl(209 29% 62%));
+    --gradient-peach: linear-gradient(135deg, hsl(0 0% 0%), hsl(0 0% 5%));
+
+    /* Dark Mode Shadows */
+    --shadow-soft: 0 4px 20px hsl(209 52% 5% / 0.8);
+    --shadow-card: 0 8px 32px hsl(209 52% 3% / 0.7);
+    --shadow-float: 0 16px 48px hsl(209 52% 1% / 0.6);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground transition-colors duration-300;
+    background: var(--gradient-primary);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply backdrop-blur-sm bg-card/80 border border-border/50;
+    box-shadow: var(--shadow-card);
+  }
+
+  .floating-button {
+    @apply fixed bottom-6 right-6 z-50 bg-primary text-primary-foreground rounded-full p-4 transition-all duration-300 hover:scale-110;
+    box-shadow: var(--shadow-float);
+  }
+
+  .category-mint {
+    background: var(--gradient-mint);
+    @apply text-accent-foreground;
+  }
+
+  .category-lilac {
+    background: var(--gradient-lilac);
+    @apply text-accent-foreground;
+  }
+
+  .category-peach {
+    background: var(--gradient-peach);
+    @apply text-accent-foreground;
+  }
+
+  .animate-smooth {
+    @apply transition-all duration-300 ease-out;
+  }
+}
